@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Códigos QR</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="qrcode-simple.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔗 Generador de Códigos QR</h1>
+            <p>Convierte tus URLs en códigos QR fácilmente</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="form-group">
+                    <label for="urlInput">Ingresa tu URL:</label>
+                    <input type="url" id="urlInput" placeholder="https://ejemplo.com" />
+                </div>
+
+                <div class="form-group">
+                    <label for="sizeSelect">Tamaño del código QR:</label>
+                    <select id="sizeSelect">
+                        <option value="200">Pequeño (200x200)</option>
+                        <option value="300" selected>Mediano (300x300)</option>
+                        <option value="400">Grande (400x400)</option>
+                        <option value="500">Extra Grande (500x500)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="colorInput">Color del QR:</label>
+                    <input type="color" id="colorInput" value="#000000" />
+                </div>
+
+                <button id="generateBtn" class="generate-btn">Generar Código QR</button>
+            </div>
+
+            <div class="output-section">
+                <div id="qrContainer" class="qr-container">
+                    <p class="placeholder">El código QR aparecerá aquí</p>
+                </div>
+                
+                <div id="downloadSection" class="download-section" style="display: none;">
+                    <button id="downloadBtn" class="download-btn">📥 Descargar QR</button>
+                    <button id="clearBtn" class="clear-btn">🗑️ Limpiar</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2024 - Generador de Códigos QR</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
